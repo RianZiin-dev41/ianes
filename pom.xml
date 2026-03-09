@@ -9,10 +9,10 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.pbe</groupId>
-	<artifactId>ianes</artifactId>
+	<artifactId>grafica</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>ianes</name>
-	<description>Projeto Spring Boot</description>
+	<name>grafica</name>
+	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>
 		<license/>
